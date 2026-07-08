@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+*.token
+auth.json
+config.local.yaml
+secrets/
+private/
